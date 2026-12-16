@@ -99,7 +99,7 @@ Avoid: "leverage," "utilize," "synergy," "game-changer," "paradigm shift"
 
 The lexical core of AI-detection lists. These are the single words models reach for far more than humans do. "Delve" is the most-cited tell in the field.
 
-Avoid: "delve," "tapestry," "landscape" (as metaphor), "realm," "crucial," "pivotal," "intricate," "meticulous / meticulously," "vibrant," "showcase," "garner," "foster / fostering," "underscore," "bolster," "boasts," "harness," "unlock," "elevate," "embark," "navigate" (metaphorical), "multifaceted," "comprehensive," "robust," "seamless," "testament," "interplay," "nestled," "renowned," "unwavering," "intricacies," "align with"
+Avoid: "delve," "tapestry," "landscape" (as metaphor), "realm," "crucial," "pivotal," "intricate," "meticulous / meticulously," "vibrant," "showcase," "garner," "foster / fostering," "underscore," "bolster," "boasts," "harness," "unlock," "elevate," "embark," "navigate" (metaphorical), "multifaceted," "comprehensive," "robust," "seamless," "testament," "interplay," "nestled," "renowned," "unwavering," "intricacies," "align with," "stall / stalls / stalled" (as a vague verdict: "where your plan will stall")
 
 Fix: plain words. "delve into" → "look at." "the martech landscape" → "the 40-odd tools most SaaS teams run." "harness" → "use." "crucial" → "important" (or cut it).
 
