@@ -1,6 +1,6 @@
 ---
 name: obsidian-ops
-description: Processes meeting transcripts into structured notes and tracks projects in an Obsidian vault, keeping linked hub notes current after every edit. Use when the user mentions "meeting notes," "process this meeting," "transcript," "project status," "create a project," "update project," "what did we decide," "what's active," "Obsidian," or "vault." Modes: process, project.
+description: 'Processes meeting transcripts into structured notes and tracks projects in an Obsidian vault, keeping linked hub notes current after every edit. Use when the user mentions "meeting notes," "process this meeting," "transcript," "project status," "create a project," "update project," "what did we decide," "what''s active," "Obsidian," or "vault." Modes: process, project.'
 version: "1.1.1"
 argument-hint: "[process|project] [project-name]"
 ---

@@ -1,5 +1,7 @@
 # Marketing Agent Skills
 
+[![Suede Skills Directory: listed](https://suedeai.directory/realjaymes/marketingagentskills/badge.svg)](https://suedeai.directory/realjaymes/marketingagentskills/)
+
 34 AI agent skills for marketing tasks, built for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) and similar AI coding assistants (Cursor, Windsurf, Codex, Cline, Roo Code).
 
 ---
